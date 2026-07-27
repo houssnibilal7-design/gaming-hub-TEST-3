@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول / إنشاء حساب - GAMING HUB MA</title>
+  <meta name="description" content="تسجيل الدخول وإنشاء حساب جديد فـ GAMING HUB MA للمعدات والأكسسوارات الأفضل فالمغرب.">
+
+  <!-- Official Gaming Hub MA Favicons -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Main Website CSS & Auth Dedicated CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="auth-styles.css">
+</head>
+<body>
+
+  <!-- Top Simple Navigation Header -->
+  <header class="main-header" style="border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
+    <div class="container header-inner" style="justify-content: space-between;">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo">
+        <img src="assets/logo.jpg" alt="GAMING HUB MA Logo" onerror="this.src='https://via.placeholder.com/40x40/00f0ff/ffffff?text=GH'">
+        <div>GAMING <span class="accent">HUB MA</span></div>
+      </a>
+
+      <!-- Quick Back to Store Link -->
+      <div>
+        <a href="index.html" class="btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">
+          <i class="fa-solid fa-arrow-right"></i>
+          <span>الرجوع للمتجر</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- AUTH SECTION MAIN WRAPPER -->
+  <main class="auth-wrapper">
+
+    <!-- Ambient Glowing Accents -->
+    <div class="auth-bg-glow-1"></div>
+    <div class="auth-bg-glow-2"></div>
+
+    <!-- MAIN AUTH CARD -->
+    <div class="auth-card">
+
+      <!-- Card Brand Header -->
+      <div class="auth-header">
+        <a href="index.html" class="auth-brand-logo">
+          <img src="assets/logo.jpg" alt="GAMING HUB MA Logo" onerror="this.src='https://via.placeholder.com/48x48/00f0ff/ffffff?text=GH'">
+        </a>
+        <h1 class="auth-brand-name">GAMING <span>HUB MA</span></h1>
+        <p class="auth-subtitle">مرحباً بك! سجّل الدخول أولا حَل حساب جديد باش تكتشف أفضل عروض الجيمينج.</p>
+      </div>
+
+      <!-- Segmented Tab Switcher -->
+      <div class="auth-tabs">
+        <div class="auth-tab-slider"></div>
+        <button type="button" class="auth-tab-btn active" data-tab="login">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span>تسجيل الدخول</span>
+        </button>
+        <button type="button" class="auth-tab-btn" data-tab="register">
+          <i class="fa-solid fa-user-plus"></i>
+          <span>إنشاء حساب</span>
+        </button>
+      </div>
+
+      <!-- FORMS CONTAINER -->
+      <div class="auth-forms-container">
+
+        <!-- ==================== 1. LOGIN FORM ==================== -->
+        <form id="login-form" class="auth-form active" novalidate>
+          
+          <!-- Email Input -->
+          <div class="form-group">
+            <label for="login-email" class="form-label">
+              البريد الإلكتروني <span class="required">*</span>
+            </label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-envelope input-icon"></i>
+              <input type="email" id="login-email" class="form-control" placeholder="مثال: user@example.com" autocomplete="email" required>
+            </div>
+            <div class="validation-message"></div>
+          </div>
+
+          <!-- Password Input -->
+          <div class="form-group">
+            <label for="login-password" class="form-label">
+              كلمة السر <span class="required">*</span>
+            </label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-lock input-icon"></i>
+              <input type="password" id="login-password" class="form-control" placeholder="••••••••" autocomplete="current-password" required>
+              <button type="button" class="toggle-password-btn" data-target="login-password" title="إظهار كلمة السر">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+            <div class="validation-message"></div>
+          </div>
+
+          <!-- Helper Row (Remember me & Forgot Password) -->
+          <div class="form-helper-row">
+            <label class="remember-me">
+              <input type="checkbox" id="login-remember" class="custom-checkbox" checked>
+              <span>تذكرني فـ هاد الجهاز</span>
+            </label>
+            <a href="#" id="open-forgot-modal" class="forgot-link">نسيتي كلمة السر؟</a>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="auth-submit-btn">
+            <span class="btn-text">دخول</span>
+            <i class="fa-solid fa-arrow-left"></i>
+            <div class="spinner"></div>
+          </button>
+
+          <!-- Social Divider -->
+          <div class="social-divider">
+            <span>أو كمل باستعمال</span>
+          </div>
+
+          <!-- Social Login Options -->
+          <div class="social-auth-grid">
+            <button type="button" class="social-btn google" onclick="loginWithGoogle()">
+              <i class="fa-brands fa-google" style="color: #ea4335;"></i>
+              <span>Google</span>
+            </button>
+            <button type="button" class="social-btn facebook" onclick="loginWithFacebook()">
+              <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+              <span>Facebook</span>
+            </button>
+          </div>
+
+        </form>
+
+        <!-- ==================== 2. REGISTER FORM ==================== -->
+        <form id="register-form" class="auth-form" novalidate>
+
+          <!-- Full Name Input -->
+          <div class="form-group">
+            <label for="reg-fullname" class="form-label">
+              الاسم الكامل <span class="required">*</span>
+            </label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-user input-icon"></i>
+              <input type="text" id="reg-fullname" class="form-control" placeholder="مثال: يوسف العلوي" autocomplete="name" required>
+            </div>
+            <div class="validation-message"></div>
+          </div>
+
+          <!-- Email Input -->
+          <div class="form-group">
+            <label for="reg-email" class="form-label">
+              البريد الإلكتروني <span class="required">*</span>
+            </label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-envelope input-icon"></i>
+              <input type="email" id="reg-email" class="form-control" placeholder="مثال: user@example.com" autocomplete="email" required>
+            </div>
+            <div class="validation-message"></div>
+          </div>
+
+          <!-- Password Input -->
+          <div class="form-group">
+            <label for="reg-password" class="form-label">
+              كلمة السر <span class="required">*</span>
+            </label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-lock input-icon"></i>
+              <input type="password" id="reg-password" class="form-control" placeholder="••••••••" autocomplete="new-password" required>
+              <button type="button" class="toggle-password-btn" data-target="reg-password" title="إظهار كلمة السر">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+            <!-- Strength Indicator -->
+            <div class="password-strength-wrap">
+              <div class="password-strength-bar">
+                <div class="password-strength-fill"></div>
+              </div>
+              <div class="password-strength-text"></div>
+            </div>
+            <div class="validation-message"></div>
+          </div>
+
+          <!-- Confirm Password Input -->
+          <div class="form-group">
+            <label for="reg-confirm-password" class="form-label">
+              تأكيد كلمة السر <span class="required">*</span>
+            </label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-shield-halved input-icon"></i>
+              <input type="password" id="reg-confirm-password" class="form-control" placeholder="••••••••" autocomplete="new-password" required>
+              <button type="button" class="toggle-password-btn" data-target="reg-confirm-password" title="إظهار كلمة السر">
+                <i class="fa-solid fa-eye"></i>
+              </button>
+            </div>
+            <div class="validation-message"></div>
+          </div>
+
+          <!-- Terms & Conditions Checkbox -->
+          <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label class="remember-me">
+              <input type="checkbox" id="reg-terms" class="custom-checkbox" checked>
+              <span style="font-size: 0.85rem;">أوافق على الشروط والأحكام وسياسة الخصوصية.</span>
+            </label>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="auth-submit-btn">
+            <span class="btn-text">إنشاء حساب</span>
+            <i class="fa-solid fa-user-plus"></i>
+            <div class="spinner"></div>
+          </button>
+
+          <!-- Social Divider -->
+          <div class="social-divider">
+            <span>أو سجل باستعمال</span>
+          </div>
+
+          <!-- Social Login Options -->
+          <div class="social-auth-grid">
+            <button type="button" class="social-btn google" onclick="loginWithGoogle()">
+              <i class="fa-brands fa-google" style="color: #ea4335;"></i>
+              <span>Google</span>
+            </button>
+            <button type="button" class="social-btn facebook" onclick="loginWithFacebook()">
+              <i class="fa-brands fa-facebook" style="color: #1877f2;"></i>
+              <span>Facebook</span>
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- FORGOT PASSWORD MODAL POPUP -->
+  <div id="forgot-modal" class="forgot-modal-overlay">
+    <div class="forgot-modal-box">
+      <button type="button" id="close-forgot-modal" class="forgot-modal-close" title="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <h3 style="font-family: var(--font-heading); color: var(--text-white); margin-bottom: 0.5rem; font-size: 1.25rem;">
+        استرجاع كلمة السر
+      </h3>
+      <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">
+        دخل البريد الإلكتروني ديالك وغادي نصيفتو ليك رابط باش تصاوب كلمة سر جديدة.
+      </p>
+
+      <form id="forgot-form" novalidate>
+        <div class="form-group">
+          <label for="forgot-email" class="form-label">البريد الإلكتروني</label>
+          <div class="input-wrapper">
+            <i class="fa-solid fa-envelope input-icon"></i>
+            <input type="email" id="forgot-email" class="form-control" placeholder="مثال: user@example.com" required>
+          </div>
+          <div class="validation-message"></div>
+        </div>
+
+        <button type="submit" class="auth-submit-btn" style="margin-top: 1rem;">
+          <span class="btn-text">إرسال رابط الاسترجاع</span>
+          <i class="fa-solid fa-paper-plane"></i>
+          <div class="spinner"></div>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Firebase JS SDK (v10 compat) & OAuth Config -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+  <script src="js/firebase-config.js"></script>
+  
+  <!-- JavaScript Modules -->
+  <script src="js/auth.js"></script>
+
+</body>
+</html>
